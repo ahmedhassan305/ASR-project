@@ -1,0 +1,6 @@
+audio_path,text,split
+audio/sample_train_1.wav,���������� ������ ��������,train
+audio/sample_train_2.wav,������ ������������ ��������,train
+audio/sample_train_3.wav,�������� �������� ������ ������������,train
+audio/sample_val.wav,�������� ����������,validation
+audio/sample_test.wav,���������� �������������� ����������,test

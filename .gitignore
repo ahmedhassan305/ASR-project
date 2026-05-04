@@ -1,0 +1,43 @@
+# Python environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs and cache
+*.log
+.cache/
+huggingface/
+wandb/
+runs/
+
+# Large model checkpoints
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Large real dataset audio
+real_data/common_voice_ar/clips/
+real_data/common_voice_ar/*.mp3
+real_data/common_voice_ar/*.wav
+
+# Keep dataset CSV metadata only
+!real_data/common_voice_ar/data.csv
+
+gradio_cached_examples/
