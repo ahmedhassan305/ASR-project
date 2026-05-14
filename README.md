@@ -1,4 +1,26 @@
-# Arabic Automatic Speech Recognition - Phase 2
+# Arabic ASR Pipeline - Whisper Fine-Tuning
+
+End-to-end Arabic automatic speech recognition project that turns a research paper study into a working ML pipeline: dataset preprocessing, Whisper fine-tuning, WER/CER evaluation, single-file inference, and a Gradio demo.
+
+This is a portfolio-ready applied ML project. It shows the full loop a hiring reviewer cares about: selecting a model, preparing audio/text data, training under local/Colab constraints, evaluating with speech metrics, and wrapping the result in a usable demo.
+
+## Hiring Signal
+
+- Fine-tunes `openai/whisper-tiny` or `openai/whisper-small` on Arabic speech data.
+- Supports both HuggingFace datasets and local CSV/audio datasets.
+- Includes reproducible smoke-test data so the pipeline can be verified without large downloads.
+- Reports WER and CER and keeps training/evaluation scripts separate from the demo UI.
+- Provides a notebook, reports, presentation assets, and command-line scripts for reviewer inspection.
+
+## Tech Stack
+
+- Python
+- HuggingFace Transformers and Datasets
+- OpenAI Whisper checkpoints
+- PyTorch
+- Evaluate / jiwer metrics
+- Gradio
+- Jupyter Notebook
 
 ## Project Objective
 
